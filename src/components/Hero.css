@@ -1,0 +1,80 @@
+.hero {
+    min-height: 75vh;
+    background-color: #222222;
+    color: #ffffff;
+
+    display: flex;
+    align-items: flex-end;
+    padding: 64px max(
+        var(--gutter),
+        calc((100% - var(--content-width)) / 2 + var(--gutter))
+    );
+
+    background-image: linear-gradient(
+        to left,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.05)
+    ), url('../assets/hero.webp');
+
+    background-size: cover;
+    background-position: center;
+    justify-content: flex-end;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 80px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 16px 0 0;
+}
+
+.hero-content {
+    max-width: 650px;
+    text-align: right;
+}
+
+.hero-button {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #111111;
+  padding: 12px 24px;
+  font-weight: 600;
+  margin-top: 24px;
+}
+
+.hero-button:hover {
+  background-color: #dddddd;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 55vh;
+    padding: 32px 24px;
+    background-position: 20% center;
+
+    background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.85),
+      rgba(0, 0, 0, 0.1)
+    ), url('../assets/hero.webp');
+  }
+
+  .hero-content {
+    text-align: left;
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(32px, 8vw, 48px);
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
